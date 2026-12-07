@@ -1,24 +1,19 @@
-\<!-- LOGANATH M // ENGINEERING PROFILE -->
+# LOGANATH M
 
-\<div align="center">
+**I build systems. I question abstractions.**
 
-# `LOGANATH M`
+`SOFTWARE ENGINEERING` · `SYSTEMS` · `INFRASTRUCTURE` · `INTELLIGENT APPLICATIONS`
 
-### I build systems. I question abstractions.
-
-**SOFTWARE ENGINEERING · SYSTEMS · INFRASTRUCTURE · INTELLIGENT APPLICATIONS**
-
-\<img src="[https://img.shields.io/badge/ENGINEERING-BEYOND_THE_INTERFACE-39D5A5?style=flat-square&labelColor=0B1018](https://img.shields.io/badge/ENGINEERING-BEYOND_THE_INTERFACE-39D5A5?style=flat-square\&labelColor=0B1018)"/> \<img src="[https://img.shields.io/badge/BASED_IN-INDIA-39D5A5?style=flat-square&labelColor=0B1018](https://img.shields.io/badge/BASED_IN-INDIA-39D5A5?style=flat-square\&labelColor=0B1018)"/>
-
-\</div>
+![Engineering](https://img.shields.io/badge/ENGINEERING-BEYOND_THE_INTERFACE-303030?style=flat-square)
+![Location](https://img.shields.io/badge/BASED_IN-INDIA-303030?style=flat-square)
 
 ---
 
-### `01 / WHOAMI`
+## 01 / WHOAMI
 
-I'm Loganath Marudachalam — a Computer Science and Engineering student with a passion for engineering systems that go beyond conventional application development.
+I'm Loganath Marudachalam — a Computer Science and Engineering student passionate about engineering systems that go beyond conventional application development.
 
-I enjoy exploring different layers of technology: from embedded hardware and computer vision to distributed systems, cloud infrastructure, backend engineering, and intelligent automation.
+I enjoy exploring different layers of technology, from embedded hardware and computer vision to distributed systems, cloud infrastructure, backend engineering, and intelligent automation.
 
 I like understanding how things work internally, experimenting with unconventional ideas, and turning concepts into working implementations.
 
@@ -33,55 +28,56 @@ I like understanding how things work internally, experimenting with unconvention
 
 ---
 
-### `02 / ENGINEERING TOOLBOX`
-
-\<div align="center">
+## 02 / ENGINEERING TOOLBOX
 
 **PROGRAMMING LANGUAGES**
 
-\<img src="[https://skillicons.dev/icons?i=go,python,js,ts,dart,r&theme=dark](https://skillicons.dev/icons?i=go,python,js,ts,dart,r\&theme=dark)"/>
+![Languages](https://skillicons.dev/icons?i=go,python,js,ts,dart,r&theme=dark)
 
 **DEVOPS & INFRASTRUCTURE**
 
-\<img src="[https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,git,github&theme=dark](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,git,github\&theme=dark)"/>
+![DevOps](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,git,github&theme=dark)
 
 **BACKEND & APPLICATION DEVELOPMENT**
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,react,express,html,css,streamlit&theme=dark](https://skillicons.dev/icons?i=nodejs,react,express,html,css,streamlit\&theme=dark)"/>
+![Backend](https://skillicons.dev/icons?i=nodejs,react,express,html,css&theme=dark)
 
 **DATABASES & DATA ENGINEERING**
 
-\<img src="[https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase&theme=dark](https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase\&theme=dark)"/>
+![Databases](https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase&theme=dark)
 
 **AI, COMPUTER VISION & SIMULATION**
 
-\<img src="[https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge\&logo=ultralytics\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SUMO-00A86B?style=for-the-badge&logoColor=white](https://img.shields.io/badge/SUMO-00A86B?style=for-the-badge\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
+![YOLOv8](https://img.shields.io/badge/YOLOv8-Object_Detection-111111?style=flat-square)
+![SUMO](https://img.shields.io/badge/SUMO-Traffic_Simulation-111111?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-App_Development-111111?style=flat-square)
 
 **GAME DEVELOPMENT**
 
-\<img src="[https://skillicons.dev/icons?i=unity&theme=dark](https://skillicons.dev/icons?i=unity\&theme=dark)"/>
+![Unity](https://skillicons.dev/icons?i=unity&theme=dark)
 
 **EMBEDDED SYSTEMS & HARDWARE**
 
-\<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark](https://skillicons.dev/icons?i=arduino,raspberrypi\&theme=dark)"/> \<img src="[https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge\&logo=nvidia\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/PYNQ--Z2-FPGA-8A2BE2?style=for-the-badge](https://img.shields.io/badge/PYNQ--Z2-FPGA-8A2BE2?style=for-the-badge)"/>
+![Embedded](https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark)
+![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-Edge_AI-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-Microcontrollers-03234B?style=flat-square)
+![PYNQ-Z2](https://img.shields.io/badge/PYNQ--Z2-FPGA_Platform-333333?style=flat-square)
 
 **OTHER TOOLS**
 
-\<img src="[https://skillicons.dev/icons?i=vscode,postman,figma&theme=dark](https://skillicons.dev/icons?i=vscode,postman,figma\&theme=dark)"/>
-
-\</div>
+![Tools](https://skillicons.dev/icons?i=vscode,postman,figma&theme=dark)
 
 ---
 
-### `03 / SELECTED ENGINEERING BUILDS`
+## 03 / SELECTED ENGINEERING BUILDS
 
 Not just applications. A collection of engineering experiments, implementations, and systems built around real-world problems.
 
-#### 01. ADAPTIVE RUNTIME-AWARE KUBERNETES SCHEDULER
+### 01. ADAPTIVE RUNTIME-AWARE KUBERNETES SCHEDULER
 
-`SYSTEMS ENGINEERING / CLOUD / ORCHESTRATION`
+`SYSTEMS ENGINEERING` / `CLOUD` / `ORCHESTRATION`
 
-An experimental Kubernetes scheduling and resource management system designed to make runtime-aware workload decisions.
+An experimental Kubernetes scheduling and resource-management system designed to make runtime-aware workload decisions.
 
 - Runtime workload analysis and idle workload detection.
 - Google Borg trace replay for workload simulation.
@@ -94,29 +90,29 @@ An experimental Kubernetes scheduling and resource management system designed to
 
 ---
 
-#### 02. CARCHECKMATE
+### 02. CARCHECKMATE
 
-`MOBILE DEVELOPMENT / AUTOMATION / COMPUTER VISION`
+`PROJECT DEVELOPMENT` / `AUTOMOTIVE` / `COMPUTER VISION`
 
 A Flutter-based used-car inspection and verification companion designed to help buyers make informed vehicle purchasing decisions.
 
 - RTO vehicle registration verification.
-- VIN, engine, chassis, tax, fitness and hypothecation checks.
+- VIN, engine, chassis, tax, fitness, and hypothecation checks.
 - Model-specific vehicle inspection checklists.
 - Dynamic risk scoring based on issue severity and repair costs.
 - OCR-powered vehicle document processing.
 - Service history and document verification.
 - Clean Architecture with BLoC state management.
 
-`FLUTTER` `DART` `FIREBASE` `FIRESTORE` `GOOGLE ML KIT` `RAPIDAPI`
+`FLUTTER` `DART` `OCR` `BLOC`
 
 [→ Explore CarCheckMate](https://github.com/CrimsonHowl/carcheckmate)
 
 ---
 
-#### 03. NET EXTRACTOR
+### 03. NET EXTRACTOR
 
-`DESKTOP ENGINEERING / SOFTWARE PACKAGING`
+`DESKTOP ENGINEERING` / `SOFTWARE PACKAGING`
 
 A standalone Windows application focused on media extraction and independent application architecture.
 
@@ -124,15 +120,15 @@ A standalone Windows application focused on media extraction and independent app
 - Separation of extraction logic from the presentation layer.
 - PySide6 desktop interface.
 - Windows standalone packaging using PyInstaller.
-- Error handling, crash recovery and end-to-end testing.
+- Error handling, crash recovery, and end-to-end testing.
 
 `PYTHON` `PYSIDE6` `PYINSTALLER`
 
 ---
 
-#### 04. MEDIA EXTRACTOR
+### 04. MEDIA EXTRACTOR
 
-`APPLICATION DEVELOPMENT / DESKTOP UI`
+`APPLICATION DEVELOPMENT` / `DESKTOP UI`
 
 A desktop-based media extraction application with a dedicated graphical interface.
 
@@ -145,9 +141,9 @@ A desktop-based media extraction application with a dedicated graphical interfac
 
 ---
 
-#### 05. SMART FLEET & RENTAL TRACKING SYSTEM
+### 05. SMART FLEET & RENTAL TRACKING SYSTEM
 
-`BIG DATA / HETEROGENEOUS DATABASE INTEGRATION`
+`BIG DATA` / `HETEROGENEOUS DATABASE INTEGRATION`
 
 A fleet and rental management system integrating MongoDB and Neo4j through an XML-driven Mediator architecture.
 
@@ -157,138 +153,114 @@ A fleet and rental management system integrating MongoDB and Neo4j through an XM
 - MongoDB for vehicle data and Neo4j for graph-based relationships.
 
 `PYTHON` `MONGODB` `NEO4J` `XML` `XSD`
-`SUMO` `YOLOv8` `PYTHON` `COMPUTER VISION`
 
 ---
 
-#### 06. DIY NETWORK ATTACHED STORAGE (NAS)
+### 06. DIY NETWORK ATTACHED STORAGE
 
-`HARDWARE ENGINEERING / STORAGE SYSTEMS / NETWORKING`
+`EMBEDDED SYSTEMS` / `LINUX` / `NETWORKING`
 
-A self-built NAS server using Raspberry Pi, exploring network-accessible storage and hardware-based infrastructure.
+A self-built NAS using Raspberry Pi as a centralized storage system accessible across devices.
 
-- Raspberry Pi-based storage server.
-- Network-accessible centralized storage.
-- Hardware and software integration.
-- Exploration of self-hosted storage infrastructure.
+- Raspberry Pi-based storage infrastructure.
+- Linux-based system configuration.
+- Network-accessible centralized file storage.
 
-`RASPBERRY PI` `LINUX` `NETWORKING` `STORAGE SYSTEMS`
+`RASPBERRY PI` `LINUX` `NETWORKING`
 
 ---
 
-#### 07. RASPBERRY PI VOICE ASSISTANT
+### 07. RASPBERRY PI VOICE ASSISTANT
 
-`EMBEDDED SYSTEMS / VOICE INTERACTION`
+`EMBEDDED DEVELOPMENT` / `VOICE INTERACTION`
 
-A voice assistant implementation built using Raspberry Pi, exploring voice-driven interaction and embedded computing.
-
-- Raspberry Pi-based assistant.
-- Voice input and command processing.
-- Hardware-software integration.
-- Exploration of voice-controlled automation.
+An embedded voice-assistant prototype built around Raspberry Pi, combining voice input with command processing.
 
 `RASPBERRY PI` `PYTHON` `EMBEDDED SYSTEMS`
 
 ---
 
-#### 08. FPGA-BASED RANDOM FOREST INFERENCE
+### 08. FPGA-BASED RANDOM FOREST INFERENCE
 
-`HARDWARE ACCELERATION / MACHINE LEARNING`
+`MACHINE LEARNING` / `FPGA` / `HARDWARE ACCELERATION`
 
-An FPGA-based Random Forest inference experiment using EEG Eye State data.
+An FPGA-oriented inference implementation for EEG eye-state classification using a trained Random Forest model.
 
-- Model development using Scikit-learn.
-- Hardware-oriented Random Forest inference.
-- High-Level Synthesis using Vivado HLS.
-- Deployment experimentation on PYNQ-Z2.
+- EEG Eye State dataset used for model development.
+- Random Forest classifier trained using Scikit-learn.
+- Hardware-oriented inference implementation using Vivado HLS.
+- Deployment and testing on the PYNQ-Z2 FPGA platform.
 
 `PYTHON` `SCIKIT-LEARN` `VIVADO HLS` `PYNQ-Z2`
 
 ---
 
-#### 09. WEATHERX – IoT CLIMATE STATION
+### 09. WEATHERX — IOT CLIMATE STATION
 
-`IOT / EMBEDDED SYSTEMS / ENVIRONMENTAL MONITORING`
+`INTERNET OF THINGS` / `EMBEDDED SYSTEMS`
 
-An IoT-based climate monitoring system focused on environmental sensing and data collection.
+An IoT-based climate-monitoring project focused on collecting and presenting environmental measurements.
 
-- Sensor integration.
-- Environmental data acquisition.
-- Embedded hardware experimentation.
-- Climate monitoring workflows.
-
-`IOT` `RASPBERRY PI` `MICROCONTROLLERS`
+`IOT` `EMBEDDED SYSTEMS` `SENSORS`
 
 ---
 
-#### 10. UNITY GAME TERRAIN DEVELOPMENT
+### 10. UNITY — 2D TERRAIN DEVELOPMENT
 
-`GAME DEVELOPMENT / 3D ENVIRONMENTS`
+`GAME DEVELOPMENT` / `2D ENVIRONMENTS`
 
-Explored 3D environment and terrain construction using the Unity game engine.
+Explored 2D terrain creation and environment development using Unity.
 
-- Terrain creation and environment design.
-- 3D scene development.
-- Game engine workflow experimentation.
-
-`UNITY` `3D ENVIRONMENT DESIGN`
+`UNITY` `2D DEVELOPMENT`
 
 ---
 
-### `04 / HARDWARE & PLATFORMS`
+## 04 / HARDWARE & PLATFORMS
 
-Hands-on experience experimenting with different computing platforms and development boards.
-
-| Platform          | Area                                     |
-| :---------------- | :--------------------------------------- |
-| Raspberry Pi 3B+  | Embedded systems, NAS, voice assistant   |
-| Raspberry Pi Zero | Compact embedded computing               |
-| Arduino Uno       | Microcontroller development              |
-| NVIDIA Jetson     | Edge computing and AI hardware           |
-| PYNQ-Z2           | FPGA development and inference           |
-| STM32             | Embedded microcontroller experimentation |
+| Platform | Engineering Focus |
+|:--|:--|
+| Raspberry Pi 3B | Embedded Linux & prototyping |
+| Raspberry Pi Zero | Compact embedded systems |
+| Arduino Uno | Microcontroller development |
+| STM32 | Embedded development |
+| NVIDIA Jetson | Edge AI platforms |
+| PYNQ-Z2 | FPGA prototyping |
 
 ---
 
-### `05 / ENGINEERING PHILOSOPHY`
+## 05 / ENGINEERING PHILOSOPHY
+
+I prefer understanding the system before building on top of it.
 
 ```text
-Understand the problem.
-        |
-        v
-Explore the internals.
-        |
-        v
-Design the architecture.
-        |
-        v
-Build the implementation.
-        |
-        v
-Test. Break. Debug.
-        |
-        v
-Engineer something better.
+       IDEA
+         |
+         v
+  UNDERSTAND THE SYSTEM
+         |
+         v
+  DESIGN THE COMPONENTS
+         |
+         v
+  BUILD & EXPERIMENT
+         |
+         v
+  TEST / OBSERVE / ITERATE
+         |
+         v
+  WORKING IMPLEMENTATION
 ```
 
-I believe the best way to understand technology is to build with it, experiment with it, and discover its limitations firsthand.
+I don't just want to use abstractions. I want to understand what happens underneath them.
 
 ---
 
-### `06 / CONNECT`
+## 06 / CONNECT
 
-Always interested in interesting engineering problems, open-source collaboration, infrastructure, and unconventional project ideas.
+**LOGANATH_M**
 
-\<div align="center">
+[GitHub](https://github.com/CrimsonHowl) ... [LinkedIn](www.linkedin.com/in/loganathm)
 
-\<a href="[https://github.com/CrimsonHowl](https://github.com/CrimsonHowl)"> \<img src="[https://img.shields.io/badge/GITHUB-Explore%20my%20work-39D5A5?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1018](https://img.shields.io/badge/GITHUB-Explore%20my%20work-39D5A5?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=0B1018)"/> \</a>
+END OF TRANSMISSION.
 
-\<a href="www.linkedin.com/in/loganathm"> \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-39D5A5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1018](https://img.shields.io/badge/LINKEDIN-Connect-39D5A5?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=0B1018)"/> \</a>
-
-\<br/>\<br/>
-
-**`END OF TRANSMISSION.`**
-
-\<sub>Built through curiosity. Engineered through experimentation.\</sub>
-
-\</div>
+`END OF TRANSMISSION.`
